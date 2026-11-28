@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Surprise ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="bg" aria-hidden="true"></div>
+
+<!-- PAGE 1: ENTRY -->
+<section id="gate">
+  <div class="glass gate-card">
+    <h1>A Little Surprise Is Waiting For You...</h1>
+    <p class="hand">Before we begin this beautiful journey, tell me one little thing.</p>
+    <form id="gateForm" autocomplete="off">
+      <label for="dd" class="sr">Birth date, day and month</label>
+      <div class="dm">
+        <input id="dd" inputmode="numeric" maxlength="2" placeholder="DD" aria-label="Day">
+        <span>-</span>
+        <input id="mm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Month">
+      </div>
+      <button type="submit" class="btn">Open my surprise</button>
+      <p id="gateError" class="error" role="alert" hidden>Oops! That's not the magical date. Try again! ❤️</p>
+    </form>
+  </div>
+</section>
+
+<!-- MAIN EXPERIENCE -->
+<main id="main" hidden>
+  <header class="hero" id="top">
+    <h1>Happy Birthday, <span id="herName">Stylish (Chinu)</span>! ❤️</h1>
+    <p class="sub">Today, we celebrate not just another year, but the beautiful journey of YOU.</p>
+    <div id="polaroids" class="polaroids"></div>
+    <a href="#journey" class="scroll-ind" aria-label="Scroll to her journey"><i></i>scroll</a>
+  </header>
+
+  <!-- LIFE JOURNEY -->
+  <section id="journey">
+    <h2>Her Life Journey</h2>
+    <div class="journey-grid">
+      <div class="sticky-col">
+        <div class="frame" id="stickyFrame"><img id="stickyImg" alt="Milestone photograph"></div>
+      </div>
+      <div class="timeline" id="timeline">
+        <div class="line"><div class="fill" id="lineFill"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos">
+    <h2>Little Moments, Big Memories 🎥</h2>
+    <div class="video-grid" id="videoGrid"></div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="finale">
+    <h2>One Last Thing... ❤️</h2>
+    <article class="letter" id="letter"></article>
+    <blockquote class="quote">Life is not measured by the number of years we live, but by the beautiful memories we create and the hearts we touch along the way.</blockquote>
+    <p class="toast-line">Here's to many more beautiful chapters ahead! 🥂❤️</p>
+    <button class="btn" id="replay">Replay Our Journey</button>
+  </section>
+</main>
+
+<div class="controls" id="controls" hidden>
+  <button id="musicBtn" class="round" aria-label="Pause music">♪</button>
+  <button id="muteBtn" class="round" aria-label="Mute music">🔊</button>
+  <button id="topBtn" class="round" aria-label="Back to top">↑</button>
+</div>
+<button id="tapMusic" class="btn tap" hidden>Tap to play music 🎵</button>
+<audio id="song" src="assets/audio/birthday-song.mp3" loop preload="auto"></audio>
+<script src="js/script.js"></script>
+</body>
+</html>
